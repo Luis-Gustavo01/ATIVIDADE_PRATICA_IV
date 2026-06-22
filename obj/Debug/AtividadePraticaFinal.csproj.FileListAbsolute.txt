@@ -1,0 +1,7 @@
+C:\codificacao\AtividadePraticaFinal\bin\Debug\AtividadePraticaFinal.exe.config
+C:\codificacao\AtividadePraticaFinal\bin\Debug\AtividadePraticaFinal.exe
+C:\codificacao\AtividadePraticaFinal\bin\Debug\AtividadePraticaFinal.pdb
+C:\codificacao\AtividadePraticaFinal\obj\Debug\AtividadePraticaFinal.csproj.AssemblyReference.cache
+C:\codificacao\AtividadePraticaFinal\obj\Debug\AtividadePraticaFinal.csproj.CoreCompileInputs.cache
+C:\codificacao\AtividadePraticaFinal\obj\Debug\AtividadePraticaFinal.exe
+C:\codificacao\AtividadePraticaFinal\obj\Debug\AtividadePraticaFinal.pdb
