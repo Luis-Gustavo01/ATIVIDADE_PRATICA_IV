@@ -64,9 +64,6 @@ namespace AtividadePraticaFinal
             }
         }
 
-        // ==========================================
-        // 1. CADASTRAR ALUNO
-        // ==========================================
         static void RegisterStudent()
         {
             Console.Clear();
@@ -87,9 +84,6 @@ namespace AtividadePraticaFinal
             Console.ReadLine();
         }
 
-        // ==========================================
-        // 2. CONSULTAR ALUNOS CADASTRADOS
-        // ==========================================
         static void ListStudents()
         {
             Console.Clear();
@@ -104,8 +98,6 @@ namespace AtividadePraticaFinal
                 foreach (var student in studentsList)
                 {
                     Console.WriteLine($"\nNome: {student.name} | CPF: {student.cpf}");
-
-                    // Busca todas as matrículas ligadas a este aluno
                     var studentEnrollments = enrollmentsList.FindAll(e => e.student == student);
 
                     if (studentEnrollments.Count > 0)
@@ -128,9 +120,6 @@ namespace AtividadePraticaFinal
             Console.ReadLine();
         }
 
-        // ==========================================
-        // 3. CADASTRAR CURSO
-        // ==========================================
         static void RegisterCourse()
         {
             Console.Clear();
@@ -174,9 +163,6 @@ namespace AtividadePraticaFinal
             Console.ReadLine();
         }
 
-        // ==========================================
-        // 4. MATRICULAR ALUNO
-        // ==========================================
         static void EnrollStudent()
         {
             Console.Clear();
@@ -236,9 +222,6 @@ namespace AtividadePraticaFinal
             Console.ReadLine();
         }
 
-        // ==========================================
-        // 5. VERIFICAR / ATUALIZAR PROGRESSO
-        // ==========================================
         static void CheckProgress()
         {
             Console.Clear();
@@ -286,9 +269,6 @@ namespace AtividadePraticaFinal
             Console.ReadLine();
         }
 
-        // ==========================================
-        // 6. REMOVER ALUNO
-        // ==========================================
         static void RemoveStudent()
         {
             Console.Clear();
@@ -324,9 +304,6 @@ namespace AtividadePraticaFinal
             Console.ReadLine();
         }
 
-        // ==========================================
-        // 7. REMOVER CURSO
-        // ==========================================
         static void RemoveCourse()
         {
             Console.Clear();
