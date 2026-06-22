@@ -5,7 +5,7 @@
         public Student student { get; set; }
         public Course course { get; set; }
         public IPayment paymentMethod { get; set; }
-        public int completedLessons { get; set; } // Aulas que ele já participou
+        public int completedLessons { get; set; }
 
         public double CalculateProgress()
         {
