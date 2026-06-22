@@ -4,7 +4,7 @@
     {
         public int id { get; set; }
         public string name { get; set; }
-        public int totalLessons { get; set; } // Total de aulas do curso
+        public int totalLessons { get; set; }
 
         public abstract void DisplayInfo();
     }
